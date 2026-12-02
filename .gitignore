@@ -1,0 +1,39 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Compiled bootstrap cache (keep directory structure via .gitignore inside)
+/bootstrap/cache/*.php
+
+# Compiled Blade views (kept out via storage/framework/views/.gitignore)
+# Listed here explicitly for clarity
+/storage/framework/views/*.php
+
+# SQLite database files (kept out via database/.gitignore)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
